@@ -1,0 +1,10 @@
+10/15/2025 12:22:16 PM	This log contains information about the import operation of the script 'simple_test.sql' into project 'CICD' on computer 'DBA-SETHUN-VM' by user'sethun.
+10/15/2025 12:22:16 PM	Started importing file: C:\VS_DBProject\GIT_Portal_SQL\simple_test.sql 
+10/15/2025 12:22:16 PM	File name C:\VS_DBProject\GIT_Portal_SQL\simple_test.sql (size: 1100)
+10/15/2025 12:22:16 PM	Parsing import script
+10/15/2025 12:22:16 PM	Total number of batches in script: 1
+10/15/2025 12:22:16 PM	Total number of statements in script: 0
+10/15/2025 12:22:16 PM	The script was successfully imported into the project.
+10/15/2025 12:22:17 PM	In the script that you provided to the import operation, one or more statements were not fully understood. These statements were moved to the ScriptsIgnoredOnImport.sql file. Review the file contents for additional information.
+10/15/2025 12:22:17 PM	A summary of the import was saved to the following location: C:\VS_DBProject\CICD\CICD\Import Script Logs\simple_test_sql_20251015042216.log
+10/15/2025 12:22:17 PM	Click Finish to continue...
